@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# Veritabanı (kullanıcıya özgü, repoya dahil edilmez)
+history.db
+
+# PDF çıktıları
+*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
